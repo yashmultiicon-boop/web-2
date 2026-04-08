@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "0EBZwxut17CHTe3g2Y3Af"
+uri = "file://artifacts/digital-marketing/public/images/hero-bg.png"
+type = "image"
+title = "Hero marketing professional"
+
+[[generated]]
+id = "6LAkBajCz-y5Xr7_HB9h5"
+uri = "file://artifacts/digital-marketing/public/images/case-study-1.png"
+type = "image"
+title = "Product packaging design"
+
+[[generated]]
+id = "DFoAkviihDipkQLEUSiLZ"
+uri = "file://artifacts/digital-marketing/public/images/case-study-2.png"
+type = "image"
+title = "Mobile app UI design"
+
+[[generated]]
+id = "u2tsuYj0uVqOfxEBcw_Jp"
+uri = "file://artifacts/digital-marketing/public/images/case-study-3.png"
+type = "image"
+title = "Brand identity design"
+
+[[generated]]
+id = "bfAPVxViq2K-wpQTECJe-"
+uri = "file://artifacts/digital-marketing/public/images/team-photo.png"
+type = "image"
+title = "Creative agency team"
