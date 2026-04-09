@@ -5,28 +5,64 @@ outputs = []
 id = "0EBZwxut17CHTe3g2Y3Af"
 uri = "file://artifacts/digital-marketing/public/images/hero-bg.png"
 type = "image"
-title = "Hero marketing professional"
+title = "Hero image"
 
 [[generated]]
 id = "6LAkBajCz-y5Xr7_HB9h5"
 uri = "file://artifacts/digital-marketing/public/images/case-study-1.png"
 type = "image"
-title = "Product packaging design"
+title = "Case study 1"
 
 [[generated]]
 id = "DFoAkviihDipkQLEUSiLZ"
 uri = "file://artifacts/digital-marketing/public/images/case-study-2.png"
 type = "image"
-title = "Mobile app UI design"
+title = "Case study 2"
 
 [[generated]]
 id = "u2tsuYj0uVqOfxEBcw_Jp"
 uri = "file://artifacts/digital-marketing/public/images/case-study-3.png"
 type = "image"
-title = "Brand identity design"
+title = "Case study 3"
 
 [[generated]]
 id = "bfAPVxViq2K-wpQTECJe-"
 uri = "file://artifacts/digital-marketing/public/images/team-photo.png"
 type = "image"
 title = "Creative agency team"
+
+[[generated]]
+id = "fcsa4lxbA17yuIxQ0b-FI"
+uri = "file://artifacts/digital-marketing/public/images/team-alex.png"
+type = "image"
+title = "Team member 1"
+
+[[generated]]
+id = "qOxaB0PwVTaf2jglvtqtY"
+uri = "file://artifacts/digital-marketing/public/images/team-maya.png"
+type = "image"
+title = "Team member 2"
+
+[[generated]]
+id = "BmsK4mxYEfIi7EVlbZent"
+uri = "file://artifacts/digital-marketing/public/images/team-jordan.png"
+type = "image"
+title = "Team member 3"
+
+[[generated]]
+id = "e6ifhDCRhFb9u6sVtM3rr"
+uri = "file://artifacts/digital-marketing/public/images/team-sam.png"
+type = "image"
+title = "Team member 4"
+
+[[generated]]
+id = "CEQkgibVuBXRF7N5UcPV0"
+uri = "file://artifacts/digital-marketing/public/images/blog-1.png"
+type = "image"
+title = "Blog post 1"
+
+[[generated]]
+id = "NpzUeHV7Ct9NAOcXZUk6k"
+uri = "file://artifacts/digital-marketing/public/images/blog-2.png"
+type = "image"
+title = "Blog post 2"
