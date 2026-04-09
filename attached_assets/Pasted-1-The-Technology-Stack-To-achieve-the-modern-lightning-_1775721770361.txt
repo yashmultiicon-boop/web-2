@@ -1,0 +1,60 @@
+1. The Technology Stack
+To achieve the modern, lightning-fast, and heavily animated feel of your references, here is the ideal modern stack:
+
+Framework: Next.js (App Router). It provides server-side rendering (SSR) and static site generation (SSG), which are crucial for blazing-fast load times (especially with heavy video/image assets) and top-tier SEO.
+
+Styling: Tailwind CSS. Perfect for rapidly building the custom, minimalist UI seen in your references. It keeps your bundle size small and makes responsive design incredibly easy.
+
+Animation Engine: GSAP (GreenSock Animation Platform). The absolute industry standard for complex, performant, scroll-linked animations.
+
+Smooth Scrolling: Lenis. A lightweight smooth scroll library that pairs flawlessly with GSAP’s ScrollTrigger to give the site that fluid, "liquid" scrolling feel.
+
+Content Management System (CMS): Sanity.io or Strapi. Since you need a blog and a dynamic portfolio for case studies, a headless CMS will allow you to update your site content without touching the code.
+
+Form Handling: Resend + React Email. For your contact page to handle inquiries seamlessly.
+
+2. Website Architecture (The Pages)
+Based on the navigation in your references and the standard needs of a creative agency, a 6-page structure is ideal:
+
+Home: The showstopper. A split hero section (like your first image), an overview of services, a rolling marquee of capabilities, a peek at case studies, and a strong call to action (CTA).
+
+About the Agency: Detailing your creative process (Research, Ideation, Development), introducing the team, and showcasing behind-the-scenes glimpses of your set designs or workflow.
+
+Services: A deep dive into your specific offerings.
+
+Work / Case Studies: A grid or masonry layout of your projects (e.g., social media ads, commercial campaigns). Clicking a project opens a dedicated dynamic page with the storyboard, script-to-prompt process, and the final video.
+
+Blog / Insights: For sharing industry trends, AI workflow breakdowns, and technical deep-dives.
+
+Contact: A clean, minimalist form with your email, social links, and a calendar booking integration (like Calendly) for immediate consultations.
+
+3. Services Provided (Tailored Content)
+We can map the layout from your third reference image (the hover-accordion list) to the actual high-end services your agency provides. Instead of generic marketing, your services section should highlight your technical and creative edge:
+
+Cinematic Commercial Production: Full-scale ad film production, from conceptualization to final cut, ensuring high-end aesthetics (incorporating specific 35mm/85mm lens styling and rich lighting).
+
+AI-Assisted Filmmaking: Utilizing cutting-edge script-to-prompt pipelines and image-to-video generation to create rapid pre-visualizations, storyboards, and distinct character packs.
+
+Brand Campaigns & Social Ads: Crafting targeted, high-retention 60-second spots tailored for digital platforms and fintech/travel brands.
+
+Art Direction & Set Design: Crafting meticulous, immersive environments—perhaps leaning into minimalist, modern Japandi aesthetics to give productions a grounded, premium feel.
+
+4. Animation Details (Next.js + GSAP)
+To make the site feel alive without overwhelming the user, we will implement these specific animation patterns:
+
+Hero Reveal (Image 1): Use GSAP to split the "Digital marketing agency" text into lines. As the page loads, the text masks reveal upward (y: 100, opacity: 0 to y: 0, opacity: 1), while the hero image elegantly scales down from 1.2x to 1x.
+
+Scroll-Triggered Accordion (Image 3): As the user scrolls into the Services section, the dark background pins in place. Hovering over a service expands the row to reveal the description and the arrow button, while the background dynamically shifts its glow.
+
+Infinite Marquee (Image 4): A continuous, smooth, horizontal scroll of your capabilities (Brand identity, Video production, etc.) using GSAP's horizontal modifier. It should pause slightly when hovered.
+
+Image Parallax & Overlaps (Image 2): As you scroll down the "About" section, the overlapping images move at slightly different speeds (parallax effect) to create a sense of 3D depth.
+
+Page Transitions: Use Framer Motion (alongside Next.js template routing) to create seamless, cinematic fade-ins between pages, so it feels like a native app rather than a traditional website.
+
+5. Extra Enhancements
+Video Integration: In the hero section, replace the static photo of the woman with a high-fidelity, looping, muted video reel of your best commercial work. It immediately establishes your filmmaking pedigree.
+
+Custom Cursors: Implement a custom dot cursor that expands into a "Play" button when hovering over case studies, or says "Read" when hovering over blog posts.
+
+Lazy Loading & Optimization: Next.js <Image> and <Video> components must be heavily utilized. Serve assets in WebP/AV1 formats to ensure the 8k-quality visuals load instantly.
